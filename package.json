@@ -1,0 +1,24 @@
+{
+  "name": "wsl-chrome-cdp-bridge",
+  "version": "0.1.0",
+  "description": "Bridge Windows-local Chrome DevTools Protocol endpoints to WSL.",
+  "type": "module",
+  "bin": {
+    "wsl-chrome-cdp-bridge": "./bin/wsl-chrome-cdp-bridge.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check bin/wsl-chrome-cdp-bridge.js && node --check src/*.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "wsl",
+    "chrome",
+    "cdp",
+    "devtools",
+    "bridge"
+  ],
+  "license": "MIT"
+}
